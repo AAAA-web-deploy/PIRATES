@@ -1,0 +1,2 @@
+:root{--pirate-content: Georgia, "Times New Roman", serif;}
+.pirate-copy{font-family:var(--pirate-content);color:#eaf1f8;line-height:1.55;}

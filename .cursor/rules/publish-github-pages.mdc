@@ -1,0 +1,17 @@
+---
+description: After site updates, push main and confirm GitHub Pages published the live site
+alwaysApply: true
+---
+
+# Publish the live site
+
+This static site is published from `main` on https://github.com/AAAA-web-deploy/PIRATES. GitHub Actions (`.github/workflows/pages.yml`) deploys GitHub Pages on every push to `main`.
+
+When the codebase changes and the user wants the live site updated (this is the standing request):
+
+1. Commit on `main`. Do not change git config. If `user.name` and `user.email` are unset, pass them only for that commit: `AAAA-web-deploy` and `338318608+AAAA-web-deploy@users.noreply.github.com`.
+2. Push to `origin` (`https://github.com/AAAA-web-deploy/PIRATES.git`) as the `AAAA-web-deploy` GitHub account. The official CLI is `C:\Users\Administrator\AppData\Local\Programs\gh\gh.exe`. The `gh` command on PATH is a different npm tool. If another account is active, run `gh auth switch --user AAAA-web-deploy` before the push, then switch back.
+3. Wait until the Publish GitHub Pages workflow succeeds.
+4. The live site is https://aaaa-web-deploy.github.io/PIRATES/
+
+Do not force-push. Do not commit secrets.

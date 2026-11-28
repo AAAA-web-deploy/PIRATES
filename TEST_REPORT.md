@@ -1,0 +1,7 @@
+# Website QA
+
+Static checks: all 46 planned production elements are present; every local HTML/CSS asset reference resolves; section anchors exist; SVG XML parses; both JavaScript files pass Node syntax checks.
+
+Offline Chromium rendering via embedded local asset bytes: desktop 1440 × 900 and mobile 390 × 844. All rendered images loaded, no horizontal document overflow, no JavaScript exceptions. Seven navigation tabs reached the correct active state on desktop, mobile menu navigation passed. The pre-launch contract is empty, the label says Coming Soon, and Copy CA is disabled. A temporary test-only address enabled copying and Etherscan; sample social/trade URL configuration was also validated without navigating to those URLs. The copy handler passed the complete 42-character address to a clipboard test substitute and displayed Copied! No test address was saved in config.js.
+
+The host environment blocks HTTP/file navigation and real clipboard permissions; browser testing used in-memory markup with original CSS/JS and data URLs for local assets. A live deployment and native clipboard write on HTTPS were not tested. No external link was opened during browser QA. Visual previews are actual browser renders, not generated design images. Differences from the reference include the new high-resolution captain pose, generated scenery, CSS font approximations, and taller responsive sections. Review the rendered previews before deployment.

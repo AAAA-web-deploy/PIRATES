@@ -1,0 +1,561 @@
+{
+  "planned_elements": 46,
+  "status": "complete inventory, improved implementation-ready asset kit; remaining visual fidelity limitations documented",
+  "assets": [
+    {
+      "path": "01_Brand/01_final_captain_logo.png",
+      "kind": "brand",
+      "source": "stormy_ethereum_pirate_emblem.png",
+      "notes": "Approved original, unchanged.",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "01_Brand/02_original_ship_medallion.png",
+      "kind": "brand",
+      "source": "image(20261128-160213).png",
+      "notes": "Original medallion shown conceptually in mockup.",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Promotional/final_banner_3x1.png",
+      "kind": "reference",
+      "source": "a_cinematic_high_detail_hyper_realistic_banner_i.png",
+      "notes": "Approved 2172 x 724 original, unchanged.",
+      "size": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "References/final_mockup.png",
+      "kind": "reference",
+      "source": "fda0c2c6-8958-43ad-a444-b0dbf1f36de0.png",
+      "notes": "User-provided design reference.",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "References/generated_asset_board.png",
+      "kind": "reference",
+      "source": "a_highly_detailed_comprehensive_asset_pack_collag.png",
+      "notes": "Generated overview, not individual production originals.",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "02_Backgrounds/04_hero.webp",
+      "kind": "background",
+      "source": "moonlit_storm_over_the_ocean.png",
+      "notes": "Standalone native-resolution image converted to WebP.",
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "02_Backgrounds/05_origin.webp",
+      "kind": "background",
+      "source": "moonlit_fortress_stormscape.png",
+      "notes": "Standalone native-resolution image converted to WebP.",
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "02_Backgrounds/06_philosophy.webp",
+      "kind": "background",
+      "source": "stormy_midnight_ocean_horizon.png",
+      "notes": "Standalone native-resolution image converted to WebP.",
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "02_Backgrounds/07_manifesto.webp",
+      "kind": "background",
+      "source": "moonlit_storm_over_the_ocean.png",
+      "notes": "Derived from standalone high-resolution scene; mirrored and/or darkened for section readability, not a distinct generated scene.",
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "02_Backgrounds/08_tokenomics_roadmap.webp",
+      "kind": "background",
+      "source": "stormy_midnight_ocean_horizon.png",
+      "notes": "Derived from standalone high-resolution scene; mirrored and/or darkened for section readability, not a distinct generated scene.",
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "02_Backgrounds/09_community.webp",
+      "kind": "background",
+      "source": "moonlit_fortress_stormscape.png",
+      "notes": "Derived from standalone high-resolution scene; mirrored and/or darkened for section readability, not a distinct generated scene.",
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "03_Illustrations/10_captain_vitalik.png",
+      "kind": "illustration",
+      "source": "ethereum_pirate_captain_vitalik.png",
+      "notes": "Standalone illustration, original dimensions and alpha channel preserved; cool silver-blue color grading. Composition differs slightly from the original mockup.",
+      "size": [
+        1122,
+        1402
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "03_Illustrations/11_pirate_ship.png",
+      "kind": "illustration",
+      "source": "ethereum_pirate_galleon.png",
+      "notes": "Standalone illustration, original dimensions and alpha channel preserved; cool silver-blue color grading. Composition differs slightly from the original mockup.",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "03_Illustrations/12_parchment.png",
+      "kind": "illustration",
+      "source": "aged_fantasy_pirate_scroll.png",
+      "notes": "Standalone illustration, original dimensions and alpha channel preserved; cool silver-blue color grading. Composition differs slightly from the original mockup.",
+      "size": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "03_Illustrations/13_ship_engraving.png",
+      "kind": "illustration",
+      "source": "Generated overview tile, alpha extracted",
+      "notes": "Native 135\u00d7116; 3\u00d7 resampled. Draft cutout; inspect edges at final scale. Alpha cleanup performed; source resolution remains limited.",
+      "size": [
+        405,
+        348
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "03_Illustrations/14_island_fortress.png",
+      "kind": "illustration",
+      "source": "Generated overview tile, alpha extracted",
+      "notes": "Native 150\u00d7116; 3\u00d7 resampled. Draft cutout; inspect edges at final scale. Alpha cleanup performed; source resolution remains limited.",
+      "size": [
+        450,
+        348
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "03_Illustrations/15_ethereum_hologram.png",
+      "kind": "illustration",
+      "source": "Original vector artwork",
+      "notes": "Rendered from scalable SVG, transparent background; no overview-tile residue.",
+      "size": [
+        720,
+        1080
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "03_Illustrations/16_ethereum_flag.png",
+      "kind": "illustration",
+      "source": "tattered_ethereum_pirate_flag.png",
+      "notes": "Standalone illustration, original dimensions and alpha channel preserved; cool silver-blue color grading. Composition differs slightly from the original mockup.",
+      "size": [
+        1122,
+        1402
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "03_Illustrations/17_community_pirate.png",
+      "kind": "illustration",
+      "source": "Generated overview tile, alpha extracted",
+      "notes": "Native 188\u00d798; 3\u00d7 resampled. Draft cutout; inspect edges at final scale. Alpha cleanup performed; source resolution remains limited.",
+      "size": [
+        564,
+        294
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "03_Illustrations/18_foreground_wave.png",
+      "kind": "illustration",
+      "source": "Generated overview tile, alpha extracted",
+      "notes": "Native 225\u00d798; 3\u00d7 resampled. Draft cutout; inspect edges at final scale. Alpha cleanup performed; source resolution remains limited.",
+      "size": [
+        675,
+        294
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "04_Icons/19_free_culture.svg",
+      "kind": "icon",
+      "source": "Original vector/CSS implementation",
+      "notes": "Scalable original artwork; roadmap icons include silver medallion."
+    },
+    {
+      "path": "04_Icons/20_open_weights_ai.svg",
+      "kind": "icon",
+      "source": "Original vector/CSS implementation",
+      "notes": "Scalable original artwork; roadmap icons include silver medallion."
+    },
+    {
+      "path": "04_Icons/21_large_coalition.svg",
+      "kind": "icon",
+      "source": "Original vector/CSS implementation",
+      "notes": "Scalable original artwork; roadmap icons include silver medallion."
+    },
+    {
+      "path": "04_Icons/22_safety.svg",
+      "kind": "icon",
+      "source": "Original vector/CSS implementation",
+      "notes": "Scalable original artwork; roadmap icons include silver medallion."
+    },
+    {
+      "path": "04_Icons/23_hoist_flag.svg",
+      "kind": "icon",
+      "source": "Original vector/CSS implementation",
+      "notes": "Scalable original artwork; roadmap icons include silver medallion."
+    },
+    {
+      "path": "04_Icons/24_gather_crew.svg",
+      "kind": "icon",
+      "source": "Original vector/CSS implementation",
+      "notes": "Scalable original artwork; roadmap icons include silver medallion."
+    },
+    {
+      "path": "04_Icons/25_spread_message.svg",
+      "kind": "icon",
+      "source": "Original vector/CSS implementation",
+      "notes": "Scalable original artwork; roadmap icons include silver medallion."
+    },
+    {
+      "path": "04_Icons/26_sail_open_seas.svg",
+      "kind": "icon",
+      "source": "Original vector/CSS implementation",
+      "notes": "Scalable original artwork; roadmap icons include silver medallion."
+    },
+    {
+      "path": "04_Icons/27_essay.svg",
+      "kind": "icon",
+      "source": "Original vector/CSS implementation",
+      "notes": "Scalable original artwork; roadmap icons include silver medallion."
+    },
+    {
+      "path": "04_Icons/28_external_link.svg",
+      "kind": "icon",
+      "source": "Original vector/CSS implementation",
+      "notes": "Scalable original artwork; roadmap icons include silver medallion."
+    },
+    {
+      "path": "04_Icons/29_pirate_wheel.svg",
+      "kind": "icon",
+      "source": "Original vector/CSS implementation",
+      "notes": "Scalable original artwork; roadmap icons include silver medallion."
+    },
+    {
+      "path": "04_Icons/30_x.svg",
+      "kind": "icon",
+      "source": "Original vector/CSS implementation",
+      "notes": "Scalable original artwork; roadmap icons include silver medallion."
+    },
+    {
+      "path": "04_Icons/31_telegram.svg",
+      "kind": "icon",
+      "source": "Original vector/CSS implementation",
+      "notes": "Scalable original artwork; roadmap icons include silver medallion."
+    },
+    {
+      "path": "04_Icons/32_ethereum.svg",
+      "kind": "icon",
+      "source": "Original vector/CSS implementation",
+      "notes": "Scalable original artwork; roadmap icons include silver medallion."
+    },
+    {
+      "path": "01_Brand/03_navigation_ship.svg",
+      "kind": "brand",
+      "source": "Original vector/CSS implementation",
+      "notes": ""
+    },
+    {
+      "path": "05_Effects/33_mist.png",
+      "kind": "effect",
+      "source": "Procedural RGBA overlay",
+      "notes": "",
+      "size": [
+        1600,
+        600
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "05_Effects/34_light_flare.png",
+      "kind": "effect",
+      "source": "Procedural RGBA overlay",
+      "notes": "",
+      "size": [
+        1600,
+        600
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "05_Effects/35_blue_aura.png",
+      "kind": "effect",
+      "source": "Procedural RGBA overlay",
+      "notes": "",
+      "size": [
+        1600,
+        600
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "05_Effects/36_water_ripple.png",
+      "kind": "effect",
+      "source": "Procedural RGBA overlay",
+      "notes": "",
+      "size": [
+        1600,
+        600
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "05_Effects/37_atmospheric_texture.png",
+      "kind": "effect",
+      "source": "Procedural RGBA overlay",
+      "notes": "",
+      "size": [
+        1600,
+        600
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "06_Typography/38_display.css",
+      "kind": "typography",
+      "source": "Original vector/CSS implementation",
+      "notes": "CSS font stack; not a font binary."
+    },
+    {
+      "path": "06_Typography/39_content.css",
+      "kind": "typography",
+      "source": "Original vector/CSS implementation",
+      "notes": "CSS font stack; not a font binary."
+    },
+    {
+      "path": "07_UI_Components/40_primary_button.svg",
+      "kind": "component",
+      "source": "Original revised SVG geometry",
+      "notes": "Individually shaped, empty responsive UI artwork. Overlay live HTML text."
+    },
+    {
+      "path": "07_UI_Components/41_secondary_button.svg",
+      "kind": "component",
+      "source": "Original revised SVG geometry",
+      "notes": "Individually shaped, empty responsive UI artwork. Overlay live HTML text."
+    },
+    {
+      "path": "07_UI_Components/42_ticker_badge.svg",
+      "kind": "component",
+      "source": "Original revised SVG geometry",
+      "notes": "Individually shaped, empty responsive UI artwork. Overlay live HTML text."
+    },
+    {
+      "path": "07_UI_Components/43_manifesto_card.svg",
+      "kind": "component",
+      "source": "Original revised SVG geometry",
+      "notes": "Individually shaped, empty responsive UI artwork. Overlay live HTML text."
+    },
+    {
+      "path": "07_UI_Components/44_roadmap_card.svg",
+      "kind": "component",
+      "source": "Original revised SVG geometry",
+      "notes": "Individually shaped, empty responsive UI artwork. Overlay live HTML text."
+    },
+    {
+      "path": "07_UI_Components/45_tokenomics_panel.svg",
+      "kind": "component",
+      "source": "Original revised SVG geometry",
+      "notes": "Individually shaped, empty responsive UI artwork. Overlay live HTML text."
+    },
+    {
+      "path": "07_UI_Components/46_decorative_divider.svg",
+      "kind": "component",
+      "source": "Original vector/CSS implementation",
+      "notes": "Empty, live-text-ready scalable frame."
+    },
+    {
+      "path": "Alternates/captain_banner_native_cutout.png",
+      "kind": "alternate/reference",
+      "notes": "Alternate or reference only; not counted among 46 planned elements.",
+      "size": [
+        936,
+        715
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Alternates/captain_logo_transparent_circle.png",
+      "kind": "alternate/reference",
+      "notes": "Alternate or reference only; not counted among 46 planned elements.",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Alternates/ethereum_hologram.svg",
+      "kind": "alternate/reference",
+      "notes": "Alternate or reference only; not counted among 46 planned elements."
+    },
+    {
+      "path": "References/Section_References/community_reference.png",
+      "kind": "alternate/reference",
+      "notes": "Alternate or reference only; not counted among 46 planned elements.",
+      "size": [
+        1024,
+        208
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "References/Section_References/hero_reference.png",
+      "kind": "alternate/reference",
+      "notes": "Alternate or reference only; not counted among 46 planned elements.",
+      "size": [
+        1024,
+        423
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "References/Section_References/manifesto_reference.png",
+      "kind": "alternate/reference",
+      "notes": "Alternate or reference only; not counted among 46 planned elements.",
+      "size": [
+        1024,
+        276
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "References/Section_References/origin_reference.png",
+      "kind": "alternate/reference",
+      "notes": "Alternate or reference only; not counted among 46 planned elements.",
+      "size": [
+        1024,
+        204
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "References/Section_References/philosophy_reference.png",
+      "kind": "alternate/reference",
+      "notes": "Alternate or reference only; not counted among 46 planned elements.",
+      "size": [
+        1024,
+        151
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "References/Section_References/tokenomics_roadmap_reference.png",
+      "kind": "alternate/reference",
+      "notes": "Alternate or reference only; not counted among 46 planned elements.",
+      "size": [
+        1024,
+        226
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Alternates/alternate_medallion.png",
+      "kind": "alternate",
+      "source": "stormy_ethereum_pirate_medallion.png",
+      "notes": "New optional artwork; not a replacement for approved brand.",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Alternates/alternate_square_logo.png",
+      "kind": "alternate",
+      "source": "captain_vitalik_stormbound_pirates.png",
+      "notes": "New optional artwork; not a replacement for approved brand.",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "Alternates/alternate_banner_3x1.png",
+      "kind": "alternate",
+      "source": "stand_with_the_ethereum_pirates.png",
+      "notes": "New optional artwork; not a replacement for approved brand.",
+      "size": [
+        2172,
+        724
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "Alternates/captain_mockup_pose.png",
+      "kind": "alternate",
+      "source": "V2 mockup trace",
+      "notes": "Lower-resolution original pose option.",
+      "size": [
+        498,
+        435
+      ],
+      "mode": "RGBA"
+    }
+  ],
+  "limitations": [
+    "Three of six backgrounds are derived variations of newly generated 1672 x 941 artwork; not six independent 2560px scenes.",
+    "Ship engraving, island fortress, community pirate and foreground wave remain V2 overview-derived low-resolution cutouts.",
+    "Two typography styles are CSS, not font binaries.",
+    "No browser implementation or visual pixel-match test has been completed."
+  ],
+  "revision": "V3"
+}
