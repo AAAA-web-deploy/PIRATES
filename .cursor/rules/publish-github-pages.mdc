@@ -12,6 +12,6 @@ When the codebase changes and the user wants the live site updated (this is the 
 1. Commit on `main`. Do not change git config. If `user.name` and `user.email` are unset, pass them only for that commit: `AAAA-web-deploy` and `338318608+AAAA-web-deploy@users.noreply.github.com`.
 2. Push to `origin` (`https://github.com/AAAA-web-deploy/PIRATES.git`) as the `AAAA-web-deploy` GitHub account. The official CLI is `C:\Users\Administrator\AppData\Local\Programs\gh\gh.exe`. The `gh` command on PATH is a different npm tool. If another account is active, run `gh auth switch --user AAAA-web-deploy` before the push, then switch back.
 3. Wait until the Publish GitHub Pages workflow succeeds.
-4. The live site is https://aaaa-web-deploy.github.io/PIRATES/
+4. The live site is https://standwiththepirates.xyz/ (GitHub Pages project URL: https://aaaa-web-deploy.github.io/PIRATES/). Keep the `CNAME` file so deploys do not remove the custom domain.
 
 Do not force-push. Do not commit secrets.
