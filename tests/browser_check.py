@@ -19,8 +19,9 @@ with sync_playwright() as p:
   page.wait_for_function("[...document.images].every(x=>x.complete&&x.naturalWidth>0)")
   assert page.evaluate('document.documentElement.scrollWidth===innerWidth')
  render(html)
- assert page.locator('#copy-ca').is_disabled()
- assert page.locator('#contract-address').inner_text()=='Coming Soon'
+ assert page.locator('#copy-ca').is_enabled()
+ assert page.locator('#contract-address').inner_text()=='0xb232fb…2ec07'
+ assert page.locator('#etherscan-link').get_attribute('href')=='https://etherscan.io/token/0xb232fb7e8e46b5ed75808b49dc7e3f2b6bb2ec07'
  assert page.locator('[data-essay]').count()==4
  assert page.locator('[data-network]').inner_text()=='Ethereum'
  assert page.locator('[data-supply]').inner_text()=='1B'
@@ -37,7 +38,7 @@ with sync_playwright() as p:
  # A test-only address, never persisted into the actual config. Use a clipboard spy
  # to verify the exact payload because browser policy denies real clipboard access.
  ca='0x'+'1234567890abcdef'*2+'12345678'
- launch=html.replace('contractAddress: ""',f'contractAddress: "{ca}"').replace('twitterUrl: "https://x.com/standwithpirate"','twitterUrl: "https://x.com/example"').replace('telegramUrl: "https://t.me/standwiththepriates"','telegramUrl: "https://t.me/example"').replace('tradingUrl: ""','tradingUrl: "https://example.com/trade"')
+ launch=html.replace('contractAddress: "0xb232fb7e8e46b5ed75808b49dc7e3f2b6bb2ec07"',f'contractAddress: "{ca}"').replace('twitterUrl: "https://x.com/standwithpirate"','twitterUrl: "https://x.com/example"').replace('telegramUrl: "https://t.me/standwiththepriates"','telegramUrl: "https://t.me/example"').replace('tradingUrl: ""','tradingUrl: "https://example.com/trade"')
  render(launch)
  assert page.locator('#copy-ca').is_enabled()
  assert page.locator('#etherscan-link').get_attribute('href')=='https://etherscan.io/token/'+ca

@@ -5,7 +5,7 @@ window.TOKEN_CONFIG = Object.freeze({
   network: "Ethereum",
   totalSupply: "1B",
   tax: "0%",
-  contractAddress: "", // Paste the real 0x... Ethereum contract here after launch.
+  contractAddress: "0xb232fb7e8e46b5ed75808b49dc7e3f2b6bb2ec07",
   twitterUrl: "https://x.com/standwithpirate",
   telegramUrl: "https://t.me/standwiththepriates",
   tradingUrl: "",      // Optional official trading page; never guessed.
