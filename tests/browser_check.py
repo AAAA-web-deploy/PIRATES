@@ -20,7 +20,7 @@ with sync_playwright() as p:
   assert page.evaluate('document.documentElement.scrollWidth===innerWidth')
  render(html)
  assert page.locator('#copy-ca').is_enabled()
- assert page.locator('#contract-address').inner_text()=='0xb232fb…2ec07'
+ assert page.locator('#contract-address').inner_text()=='0xb232fb…b2ec07'
  assert page.locator('#etherscan-link').get_attribute('href')=='https://etherscan.io/token/0xb232fb7e8e46b5ed75808b49dc7e3f2b6bb2ec07'
  assert page.locator('[data-essay]').count()==4
  assert page.locator('[data-network]').inner_text()=='Ethereum'
