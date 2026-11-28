@@ -6,8 +6,8 @@ window.TOKEN_CONFIG = Object.freeze({
   totalSupply: "1B",
   tax: "0%",
   contractAddress: "", // Paste the real 0x... Ethereum contract here after launch.
-  twitterUrl: "",      // Paste your official X profile URL.
-  telegramUrl: "",     // Paste your official Telegram community URL.
+  twitterUrl: "https://x.com/standwithpirate",
+  telegramUrl: "https://t.me/standwiththepriates",
   tradingUrl: "",      // Optional official trading page; never guessed.
   originalEssayUrl: "https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html"
 });

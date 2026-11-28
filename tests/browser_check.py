@@ -37,7 +37,7 @@ with sync_playwright() as p:
  # A test-only address, never persisted into the actual config. Use a clipboard spy
  # to verify the exact payload because browser policy denies real clipboard access.
  ca='0x'+'1234567890abcdef'*2+'12345678'
- launch=html.replace('contractAddress: ""',f'contractAddress: "{ca}"').replace('twitterUrl: ""','twitterUrl: "https://x.com/example"').replace('telegramUrl: ""','telegramUrl: "https://t.me/example"').replace('tradingUrl: ""','tradingUrl: "https://example.com/trade"')
+ launch=html.replace('contractAddress: ""',f'contractAddress: "{ca}"').replace('twitterUrl: "https://x.com/standwithpirate"','twitterUrl: "https://x.com/example"').replace('telegramUrl: "https://t.me/standwiththepriates"','telegramUrl: "https://t.me/example"').replace('tradingUrl: ""','tradingUrl: "https://example.com/trade"')
  render(launch)
  assert page.locator('#copy-ca').is_enabled()
  assert page.locator('#etherscan-link').get_attribute('href')=='https://etherscan.io/token/'+ca
